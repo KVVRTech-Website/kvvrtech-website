@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="KVVR Tech builds reliable SaaS and custom software using .NET, Python, React/Angular/Vue—deployed on AWS/Azure with CI/CD, observability, and NDA by default.">
+    <meta property="og:title" content="KVVR Tech | Build, Modernize & Scale — Web · Mobile · Cloud">
+    <meta property="og:description"
+        content="KVVR Tech builds reliable SaaS and custom software using .NET, Python, React/Angular/Vue—deployed on AWS/Azure with CI/CD, observability, and NDA by default.">
+    <meta property="og:type" content="website">
+    <title>KVVR Tech</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Particles Background -->
+    <div class="particles-container" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="KVVR Tech Logo" class="logo-image">
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#why-us" class="nav-link">Why Choose Us</a></li>
+                <li><a href="#careers" class="nav-link">Careers</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="mailto:info@kvvrtech.com" class="btn btn-nav-cta">Get a Quote</a>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-gradient"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Next Generation of Software Solutions.</h2>
+                <p class="hero-subtitle">KVVR Tech is a global technology company that designs, develops, and scales
+                    powerful SaaS products and custom enterprise solution. From idea to deployment, we combine
+                    innovation, engineering excellence, and AI-driven intelligence to help businesses thrive in a
+                    connected world.</p>
+                <div class="hero-buttons">
+                    <a href="mailto:contact@kvvrtech.com" class="btn btn-primary">Contact Us</a>
+                    <a href="mailto:info@kvvrtech.com" class="btn btn-secondary">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Capabilities Carousel Section -->
+    <section class="capabilities">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Capabilities</h2>
+                <p class="section-subtitle">From product strategy to cloud operations, we combine strong engineering
+                    principles with modern technologies to build software that lasts.</p>
+            </div>
+            <div class="carousel-wrapper">
+                <button class="carousel-btn carousel-prev" id="carousel-prev">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <div class="carousel-container" id="carousel-container">
+                    <div class="capability-card glass-card">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Product Engineering</h3>
+                        <p>Clean architecture, code reviews, and quality automation.</p>
+                    </div>
+                    <div class="capability-card glass-card">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3>Monitoring & Observability</h3>
+                        <p>Logs, metrics, alerts, and system visibility.</p>
+                    </div>
+                    <div class="capability-card glass-card">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                            </svg>
+                        </div>
+                        <h3>AI & Automation</h3>
+                        <p>Intelligent workflows, API-based integrations.</p>
+                    </div>
+                    <div class="capability-card glass-card">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Cloud Infrastructure</h3>
+                        <p>Secure, scalable, and monitored environments.</p>
+                    </div>
+                    <div class="capability-card glass-card">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Performance Optimization</h3>
+                        <p>Faster response times and efficient resource use.</p>
+                    </div>
+                    <div class="capability-card glass-card">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Security & Compliance</h3>
+                        <p>NDA, data protection, and access control.</p>
+                    </div>
+                    <div class="capability-card glass-card">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Agile Delivery</h3>
+                        <p>Milestones, sprints, and transparent progress.</p>
+                    </div>
+                    <div class="capability-card glass-card">
+                        <div class="capability-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 3v18h18"></path>
+                                <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path>
+                            </svg>
+                        </div>
+                        <h3>Lifecycle Management</h3>
+                        <p>Continuous updates, support, and maintenance.</p>
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-next" id="carousel-next">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+            <div class="carousel-dots" id="carousel-dots"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Services</h2>
+                <p class="section-subtitle">We deliver end-to-end systems — from planning to production — with clarity,
+                    transparency, and measurable outcomes.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Web Application Development</h3>
+                    <p class="service-description">Build custom, high-performance web platforms with modern frameworks
+                        and best practices for responsiveness, scalability, and security.</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">SaaS Product Development</h3>
+                    <p class="service-description">From concept to launch: multi-tenant architecture, billing,
+                        environments, observability, and smooth deployments on AWS/Azure.</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Application Modernization</h3>
+                    <p class="service-description">Revitalize legacy applications to improve performance, user
+                        experience, maintainability, and readiness for modern cloud environments.</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="18" cy="18" r="3"></circle>
+                            <circle cx="6" cy="6" r="3"></circle>
+                            <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                            <line x1="6" y1="9" x2="6" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">API Development & Integration</h3>
+                    <p class="service-description">Design and implement RESTful APIs, authentication,
+                        third-partyintegrations, and internal tooling with strong documentation.</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Cloud & DevOps</h3>
+                    <p class="service-description">Design and manage reliable infrastructure pipelines with automated
+                        deployments, continuous integration, and built-in monitoring for seamless scalability.</p>
+                </div>
+                <div class="service-card glass-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                            </path>
+                            <polyline points="7.5 4.21 12 6.81 16.5 4.21"></polyline>
+                            <polyline points="7.5 19.79 7.5 14.6 3 12"></polyline>
+                            <polyline points="21 12 16.5 14.6 16.5 19.79"></polyline>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">AI API Integration</h3>
+                    <p class="service-description">Enhance applications with intelligent automation and data-driven
+                        insights through seamless integration of AI-powered services and APIs.</p>
+                </div>
+            </div>
+            <div class="services-cta">
+                <a href="mailto:contact@kvvrtech.com" class="btn btn-primary">Discuss Your Use Case → Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About KVVR Tech</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-paragraph">
+                        KVVR Tech is a software engineering company that designs and delivers reliable digital products
+                        for startups, SMEs, and enterprises.
+                        We specialize in building modern SaaS platforms and scalable business solutions across web,
+                        mobile, and cloud ecosystems.
+                    </p>
+                    <p class="about-paragraph">
+                        Our approach blends structured engineering, agile delivery, and transparent collaboration —
+                        ensuring every project is secure, maintainable, and built for growth.
+                    </p>
+                    <p class="about-paragraph">
+                        All client partnerships are handled with strict confidentiality and data-protection standards,
+                        with complete IP ownership granted to our clients.
+                    </p>
+                    <div class="core-values">
+                        <div class="value-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <span>Excellence</span>
+                        </div>
+                        <div class="value-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="12" y1="16" x2="12" y2="12"></line>
+                                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                            </svg>
+                            <span>Transparency</span>
+                        </div>
+                        <div class="value-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            <span>Security</span>
+                        </div>
+                        <div class="value-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                                <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                                <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                            </svg>
+                            <span>Innovation</span>
+                        </div>
+                        <div class="value-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                            <span>Scalability</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="founder-highlight glass-card">
+                    <div class="founder-image">
+                        <img src="founder.jpg" alt="Vishnuvardhan Reddy Komatireddy">
+                    </div>
+                    <h3>Vishnuvardhan Reddy Komatireddy</h3>
+                    <p class="founder-role">Founder</p>
+                    <a href="mailto:vishnuvardhanreddy.komatireddy@kvvrtech.com" class="founder-email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Team</h2>
+                <p class="section-subtitle">A focused engineering group that ships clean, dependable software.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member glass-card">
+                    <div class="member-avatar">VK</div>
+                    <h3>Vishnuvardhan Reddy Komatireddy</h3>
+                    <p class="member-role">Full-Stack Software Developer</p>
+                    <a href="mailto:vishnuvardhanreddy.komatireddy@kvvrtech.com" class="member-email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        Email
+                    </a>
+                </div>
+                <div class="team-member glass-card">
+                    <div class="member-avatar">RY</div>
+                    <h3>Rameshwara Yellepeddi</h3>
+                    <p class="member-role">Full-Stack Software Developer</p>
+                    <a href="mailto:rameshwara.yellepeddi@kvvrtech.com" class="member-email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        Email
+                    </a>
+                </div>
+                <div class="team-member glass-card">
+                    <div class="member-avatar">BK</div>
+                    <h3>Bhavya Koduru</h3>
+                    <p class="member-role">Software Developer</p>
+                    <a href="mailto:bhavya.koduru@kvvrtech.com" class="member-email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        Email
+                    </a>
+                </div>
+                <div class="team-member glass-card">
+                    <div class="member-avatar">BP</div>
+                    <h3>Bhavana Pasula</h3>
+                    <p class="member-role">Software Developer</p>
+                    <a href="mailto:bhavana.pasula@kvvrtech.com" class="member-email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Clients Choose KVVR Tech</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card glass-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3>Confidential & Secure</h3>
+                    <p>Every engagement follows strict confidentiality, with data protection and IP ownership
+                        guaranteed.</p>
+                </div>
+                <div class="benefit-card glass-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Modern Technology Foundation</h3>
+                    <p>Future-ready systems built with proven, scalable technologies and cloud-native principles.</p>
+                </div>
+                <div class="benefit-card glass-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Engineering Excellence</h3>
+                    <p>Disciplined design, clean architecture, and best-practice development across every project.</p>
+                </div>
+                <div class="benefit-card glass-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 3v18h18"></path>
+                            <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path>
+                        </svg>
+                    </div>
+                    <h3>Reliability & Performance</h3>
+                    <p>Robust testing, monitoring, and uptime standards that ensure consistent performance.</p>
+                </div>
+                <div class="benefit-card glass-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="16" y1="2" x2="16" y2="6"></line>
+                            <line x1="8" y1="2" x2="8" y2="6"></line>
+                            <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                    </div>
+                    <h3>Transparency & Collaboration</h3>
+                    <p>Clear communication, defined milestones, and visibility at every stage of delivery.</p>
+                </div>
+                <div class="benefit-card glass-card">
+                    <div class="benefit-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <h3>Value-Driven Partnership</h3>
+                    <p>Enterprise-grade quality and accountability delivered with agility and cost efficiency.</p>
+                </div>
+            </div>
+            <div class="metrics-band">
+                <div class="metric-item">
+                    <span class="metric-value">99.9%</span>
+                    <span class="metric-label">Uptime Targets</span>
+                </div>
+                <div class="metric-item">
+                    <span class="metric-value">Seamless</span>
+                    <span class="metric-label">Release</span>
+                </div>
+                <div class="metric-item">
+                    <span class="metric-value">Security-First</span>
+                    <span class="metric-label">Culture</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section class="careers" id="careers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Careers at KVVR Tech</h2>
+                <p class="section-subtitle">At KVVR Tech,We&apos;re always looking for passionate individuals who want
+                    to create innovative products and world-class software solutions.
+                    Whether you&apos;re an engineer, designer, or problem-solver — if you believe in quality, ownership,
+                    and continuous learning, we&apos;d love to hear from you.</p>
+            </div>
+            <div class="careers-content">
+                <div class="job-listings">
+                    <h3>Open Applications</h3>
+                    <div class="job-list">
+                        <div class="job-item glass-card">
+                            <div class="job-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                            </div>
+                            <span>Full-Stack Developer</span>
+                        </div>
+                        <div class="job-item glass-card">
+                            <div class="job-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                            </div>
+                            <span>Frontend Engineer</span>
+                        </div>
+                        <div class="job-item glass-card">
+                            <div class="job-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9 11l3 3L22 4"></path>
+                                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                                </svg>
+                            </div>
+                            <span>QA Engineer</span>
+                        </div>
+                    </div>
+                    <div class="apply-info glass-card">
+                        <h4>How to Apply</h4>
+                        <p>If you have skills and are looking to gain real-world experience, KVVR Tech welcomes
+                            individuals who align with our vision.</p>
+                        <p>Send your resume or portfolio to <a href="mailto:hr@kvvrtech.com">hr@kvvrtech.com</a> with
+                            the subject "Application for [Role]".</p>
+                        <p>Our team reviews every application and will contact you if there&apos;s a potential match.
+                        </p>
+                    </div>
+                </div>
+                <div class="apply-actions">
+                    <a href="mailto:hr@kvvrtech.com" class="btn btn-primary btn-pulse">Apply Now</a>
+                    <a href="mailto:vishnuvardhanreddy.komatireddy@kvvrtech.com" class="btn btn-secondary">Ask a
+                        Developer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Build Something Great</h2>
+                <p class="section-subtitle">Tell us about your idea or requirements. We typically reply within 24 hours.
+                </p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-form-container glass-card">
+                    <form action="https://formspree.io/f/xzzwnvwg" method="POST" id="contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company/Organization</label>
+                                <input type="text" id="company" name="company" placeholder="Optional">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Summary *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..."
+                                required></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="budget">Budget Range</label>
+                                <select id="budget" name="budget">
+                                    <option value="">Select budget</option>
+                                    <option value="5k-10k">$5,000 - $10,000</option>
+                                    <option value="10k-25k">$10,000 - $25,000</option>
+                                    <option value="25k-50k">$25,000 - $50,000</option>
+                                    <option value="50k-100k">$50,000 - $100,000</option>
+                                    <option value="100k+">$100,000+</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="timeline">Timeline</label>
+                                <select id="timeline" name="timeline">
+                                    <option value="">Select timeline</option>
+                                    <option value="urgent">Urgent (1-2 weeks)</option>
+                                    <option value="short">Short-term (1-3 months)</option>
+                                    <option value="medium">Medium-term (3-6 months)</option>
+                                    <option value="long">Long-term (6+ months)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-detail glass-card">
+                        <h4>Primary Emails</h4>
+                        <a href="mailto:contact@kvvrtech.com" class="email-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            contact@kvvrtech.com
+                        </a>
+                        <a href="mailto:support@kvvrtech.com" class="email-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            support@kvvrtech.com
+                        </a>
+                        <a href="mailto:info@kvvrtech.com" class="email-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            info@kvvrtech.com
+                        </a>
+                    </div>
+                    <!-- <div class="social-links glass-card">
+                        <h4>Connect With Us</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-icon" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-icon" aria-label="Upwork">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p>© KVVR Tech 2025</p>
+                </div>
+                <div class="footer-center">
+                    <p>Build · Deploy · Scale</p>
+                </div>
+                <div class="footer-right">
+                    <a href="privacy.html" target="_blank">Privacy</a>
+                    <a href="terms.html" target="_blank">Terms</a>
+                    <a href="#careers">Careers</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', async function (event) {
+            event.preventDefault();
+            const form = event.target;
+            const successMsg = document.getElementById('form-success');
+            const errorMsg = document.getElementById('form-error');
+
+            try {
+                const response = await fetch(form.action, {
+                    method: form.method,
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    successMsg.classList.remove('hidden');
+                    form.reset();
+                } else {
+                    errorMsg.classList.remove('hidden');
+                }
+            } catch (error) {
+                errorMsg.classList.remove('hidden');
+            }
+        });
+    </script>
+
+</body>
+
+</html>
