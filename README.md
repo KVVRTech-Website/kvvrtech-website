@@ -89,7 +89,7 @@ Enhanced contact form with:
 - Timeline (dropdown)
 
 **Contact Information:**
-- Primary emails: contact@kvvrtech.com, support@kvvrtech.com
+- Primary emails: contact@kvvrtech.com, support@kvvrtech.com, info@kvvrtech.com
 - Social links: LinkedIn, GitHub, Upwork
 
 #### 📄 **Footer**
